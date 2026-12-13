@@ -440,13 +440,13 @@ NEXT to: Ghali and Noa
 <!-- Account verification: simoouahbiGHALINOA -->
 
 <!-- ECO-SYS PROFILE START -->
-## 🌾 🌽 📜 📒 🧰 🌮 🦒 Agriculture Event Ledger
+## 🌾 Agriculture Event Ledger
 
-**About:** ECO-SYS Agriculture project focused on event history tracking, maintained in a dedicated repository.
+**About 🌽:** ECO-SYS Agriculture project focused on event history 📜 tracking, maintained in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-agriculture-event-ledger/](https://simoouahbighalinoa.github.io/eco-agriculture-event-ledger/)
+📒 **Website:** [https://simoouahbighalinoa.github.io/eco-agriculture-event-ledger/](https://simoouahbighalinoa.github.io/eco-agriculture-event-ledger/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🌮
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦒 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
